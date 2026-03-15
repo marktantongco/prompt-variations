@@ -1,64 +1,59 @@
-# 10 Prompt Variations by Audience
+# AI Product Builder - Unified Workflow
 
-A unified interactive web app showcasing all 10 prompt variations for AI-powered web generation.
+A unified interactive web app showcasing **10 Prompt Variations by Audience** + **10 Dolphin Mode Creative UI Concepts**.
 
-## Unified Workflow: AI PRODUCT BUILDER
+## Unified Workflow
 
-The **AI PRODUCT BUILDER** serves as the foundation that can absorb all other variations:
+**AI PRODUCT BUILDER** = Next.js + Tailwind + GSAP
 
-```
-AI PRODUCT BUILDER = Next.js + Tailwind + GSAP
-                    ↑        ↑       ↑
-         Framework  │   Styling  Animation
-         Foundation│   System    System
-```
+This foundation absorbs all variations into one extensible workflow.
 
-## 10 Audience Variations
+---
 
-| # | Audience | Style | Use Case |
-|---|----------|-------|----------|
-| 1 | DEVELOPER | Code-focused, terminal aesthetic | Full code generation |
-| 2 | PRODUCT DESIGNER | Clean, systematic | Design rationale |
-| 3 | STARTUP FOUNDER | Premium, bold | MVP, startup |
-| 4 | INTERACTIVE INFOGRAPHIC | Data viz, charts | Visual storytelling |
-| 5 | GEN-Z UI | Neon, dark-mode, card-based | Modern apps |
-| 6 | **AI PRODUCT BUILDER** | Tech-forward, futuristic | **Unified foundation** |
-| 7 | NO-CODE FRIENDLY | Simple, drag-drop | Low-code tools |
-| 8 | EDUCATIONAL DEMO | Tutorial-style | Learning platforms |
-| 9 | PORTFOLIO | Minimal, elegant | Showcase sites |
-| 10 | EXPERIMENTAL CREATIVE | Bold, scroll triggers | Innovation |
+## 10 Prompt Variations by Audience
 
-## Unified Implementation
+| # | Audience | Description |
+|---|----------|-------------|
+| 1 | DEVELOPER | Full Next.js + Tailwind + Framer Motion |
+| 2 | PRODUCT DESIGNER | Ultra-modern with design rationale |
+| 3 | STARTUP FOUNDER | Premium mobile-first |
+| 4 | INTERACTIVE INFOGRAPHIC | Scroll interactions |
+| 5 | GEN-Z UI | Neon, dark-mode, card-based |
+| 6 | **AI PRODUCT BUILDER** | **Unified foundation** |
+| 7 | NO-CODE FRIENDLY | Low-code concepts |
+| 8 | EDUCATIONAL DEMO | Visual learning |
+| 9 | PORTFOLIO | Minimal, elegant |
+| 10 | EXPERIMENTAL CREATIVE | Bold, scroll triggers |
 
-Each variation can be implemented with the unified workflow:
+---
 
-```typescript
-// Unified prompt template
-const unifiedPrompt = {
-  role: "AI Product Builder",
-  stack: {
-    framework: "Next.js 14 App Router",
-    styling: "Tailwind CSS", 
-    animation: "GSAP"
-  },
-  incorporate: {
-    developer: (prompt) => `${prompt} - Full code generation`,
-    productDesigner: (prompt) => `${prompt} - Design rationale`,
-    startupFounder: (prompt) => `${prompt} - Startup-ready`,
-    genZ: (prompt) => `${prompt} - Neon, dark-mode`,
-    // ... all variations
-  }
-}
-```
+## Dolphin Mode — 10 Creative UI Concepts
+
+| # | Concept | Description |
+|---|---------|-------------|
+| 1 | Scroll as Navigation | Sections animate like chapters |
+| 2 | Skill Map Interface | Interactive node graph |
+| 3 | AI-assisted UI | Interface rearranges on typing |
+| 4 | Card-based micro-apps | Cards open mini tools |
+| 5 | Data-driven storytelling | Charts animate on scroll |
+| 6 | Gesture-first mobile | Swipe instead of menus |
+| 7 | AI search panel | Natural language filters |
+| 8 | Live theme switcher | Neon/minimal/glass toggle |
+| 9 | Canvas mode | Visual element manipulation |
+| 10 | Interactive infographic | Site as moving infographic |
+
+---
+
+## Tech Stack
+
+- **Framework:** Next.js 14 App Router
+- **Styling:** Tailwind CSS
+- **Animation:** GSAP, Framer Motion
+- **Deployment:** Vercel
+
+---
 
 ## Deployment
 
 - **GitHub:** https://github.com/marktantongco/prompt-variations
 - **Vercel:** https://prompt-variations.vercel.app
-
-## Tech Stack
-
-- Next.js 14
-- Tailwind CSS
-- GSAP
-- Framer Motion
